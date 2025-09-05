@@ -19,21 +19,47 @@ The combiner maps the notes from the second file onto the timing structure of th
 
 ## Usage
 
+### Combining MIDI Files
+
 ```bash
 python combiner.py <rhythm_file> <notes_file> <output_file> <matching_offset>
 ```
 
-### Parameters
+#### Parameters
 
 - `rhythm_file`: MIDI file providing the timing/rhythm (e.g., `Groov.mid`)
 - `notes_file`: MIDI file providing the notes/melody (e.g., `Notes.mid`)
 - `output_file`: Name for the combined output file
 - `matching_offset`: Integer offset to align the note sequences
 
-### Example
+#### Example
 
 ```bash
 python combiner.py Groov.mid Notes.mid output.mid 0
+```
+
+### Playing and Testing
+
+The `play.py` script provides playback functionality and a demo mode:
+
+#### Play a single MIDI file:
+```bash
+python play.py <file_path>
+```
+
+#### Demo mode (compare before/after):
+```bash
+python play.py --demo <groove_file> <notes_file> [offset]
+```
+
+The demo mode will:
+1. Play the groove file for 10 seconds
+2. Play the notes file for 10 seconds  
+3. Combine the files and play the result for 20 seconds
+
+#### Demo Example:
+```bash
+python play.py --demo Groov.mid Notes.mid 0
 ```
 
 ## How It Works

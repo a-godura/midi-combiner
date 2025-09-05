@@ -1,8 +1,7 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git init:*)",
-      "Bash(git --version)"
+      "Bash(npm run lint)"
     ],
     "deny": [],
     "ask": []
